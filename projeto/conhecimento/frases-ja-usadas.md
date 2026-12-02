@@ -1,6 +1,6 @@
 # Frases já usadas (não repetir ideia nem estrutura)
 
-Gerado em 2026-11-25 a partir de lotes/*/posts.json.
+Gerado em 2026-12-02 a partir de lotes/*/posts.json.
 
 ## Lote 2026-11-14 (CONTRAEXEMPLO: tom de bronca/aula de gestão, não imitar)
 
@@ -66,6 +66,16 @@ Gerado em 2026-11-25 a partir de lotes/*/posts.json.
 - 07/12 · padrão 1 · O mesmo Deus que te viu chorar escondido no carro vai te ver sorrir de janela aberta. Envie pra si mesmo se acredita.
 - 08/12 · padrão 2 · Nenhum diploma na parede vale mais do que o bom dia que você dá pra quem limpa a sua sala.
 - 09/12 · padrão 4 · A vitória vai ter o meu nome na porta, mas vai ter o sobrenome de cada um que acreditou comigo. Manda pra quem está acreditando com você.
+
+## Lote 2026-12-10
+
+- 10/12 · padrão 3 · Seu honorário carrega cada Natal que você passou com uma petição no colo. Cobre com o orgulho de quem pagou primeiro.
+- 11/12 · padrão 1 · Você ainda vai receber uma notícia que vai te fazer ligar pra sua mãe, chorando de alegria. Envie pra si mesmo se acredita.
+- 12/12 · padrão 4 · Tem gente que bate palma pra sua vitória mais alto do que você mesmo. Guarde essas pessoas pra sempre. Manda pra quem vibra com cada conquista sua.
+- 13/12 · padrão 2 · Repare: o galho mais carregado de fruto é sempre o que mais se curva. Que a sua prosperidade te deixe assim.
+- 14/12 · padrão 1 · Noé construiu a arca com o céu limpo. O que você constrói hoje, sem ninguém entender, vai ser o seu abrigo amanhã. Envie pra si mesmo se acredita.
+- 15/12 · padrão 3 · Um relógio bem feito não muda de preço quando alguém acha caro. Ele só continua marcando a hora certa.
+- 16/12 · padrão 1 · Que o próximo ano te encontre com a casa cheia, a conta em dia e o coração em paz. Envie pra si mesmo se acredita.
 
 ## Lote _descartado-2026-11-23 (descartado, não publicado)
 
