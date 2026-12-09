@@ -1,6 +1,6 @@
 # Frases já usadas (não repetir ideia nem estrutura)
 
-Gerado em 2026-12-02 a partir de lotes/*/posts.json.
+Gerado em 2026-12-09 a partir de lotes/*/posts.json.
 
 ## Lote 2026-11-14 (CONTRAEXEMPLO: tom de bronca/aula de gestão, não imitar)
 
@@ -76,6 +76,15 @@ Gerado em 2026-12-02 a partir de lotes/*/posts.json.
 - 14/12 · padrão 1 · Noé construiu a arca com o céu limpo. O que você constrói hoje, sem ninguém entender, vai ser o seu abrigo amanhã. Envie pra si mesmo se acredita.
 - 15/12 · padrão 3 · Um relógio bem feito não muda de preço quando alguém acha caro. Ele só continua marcando a hora certa.
 - 16/12 · padrão 1 · Que o próximo ano te encontre com a casa cheia, a conta em dia e o coração em paz. Envie pra si mesmo se acredita.
+
+## Lote 2026-12-18
+
+- 18/12 · padrão 2 · O terno mudou, a sala mudou, o carro mudou. Que nunca mude o coração de quem parcelou o primeiro terno em dez vezes.
+- 19/12 · padrão 3 · Ninguém paga o marceneiro pela madeira. Paga pelas mãos que sabem transformar madeira em mesa. Valorize as suas.
+- 20/12 · padrão 1 · A chave do lugar que você tanto pediu já tem o seu nome gravado. Só falta chegar o dia da entrega. Envie pra si mesmo se acredita.
+- 21/12 · padrão 4 · Quem dividiu a marmita com você no começo merece lugar na sua ceia pra sempre. Manda pra quem dividiu o pouco com você.
+- 22/12 · padrão 2 · Antes de pedir um ano novo, agradeça pelo ano que te trouxe inteiro até aqui.
+- 23/12 · padrão 1 · Deus escolheu nascer numa manjedoura. Começo humilde nunca foi sinal de futuro pequeno. Envie pra si mesmo se acredita.
 
 ## Lote _descartado-2026-11-23 (descartado, não publicado)
 
