@@ -1,6 +1,6 @@
 # Frases já usadas (não repetir ideia nem estrutura)
 
-Gerado em 2026-12-09 a partir de lotes/*/posts.json.
+Gerado em 2026-12-16 a partir de lotes/*/posts.json.
 
 ## Lote 2026-11-14 (CONTRAEXEMPLO: tom de bronca/aula de gestão, não imitar)
 
@@ -85,6 +85,16 @@ Gerado em 2026-12-09 a partir de lotes/*/posts.json.
 - 21/12 · padrão 4 · Quem dividiu a marmita com você no começo merece lugar na sua ceia pra sempre. Manda pra quem dividiu o pouco com você.
 - 22/12 · padrão 2 · Antes de pedir um ano novo, agradeça pelo ano que te trouxe inteiro até aqui.
 - 23/12 · padrão 1 · Deus escolheu nascer numa manjedoura. Começo humilde nunca foi sinal de futuro pequeno. Envie pra si mesmo se acredita.
+
+## Lote 2026-12-24
+
+- 24/12 · padrão 2 · Na noite mais importante da história, a notícia chegou primeiro a pastores cuidando do rebanho. Deus honra quem está no campo fazendo a sua parte.
+- 25/12 · padrão 1 · A estrela não mostrou aos magos o caminho inteiro. Só o próximo passo, uma noite de cada vez. E foi o suficiente pra chegarem. Envie pra si mesmo se acredita.
+- 26/12 · padrão 3 · Ninguém lembra do farol nas noites de mar calmo. Mas, na tempestade, é ele que traz o barco de volta. Seu trabalho tem esse valor.
+- 27/12 · padrão 4 · Uma lenha sozinha apaga antes da meia-noite. Juntas, aquecem a casa até o dia amanhecer. Manda pra quem segue aceso ao seu lado.
+- 28/12 · padrão 1 · Cada "não" que você ouviu este ano estava limpando a mesa pro "sim" que vem aí. Envie pra si mesmo se acredita.
+- 29/12 · padrão 2 · Nenhuma vitória sua começou em você. Começou numa mesa de cozinha, com alguém fazendo conta pra você poder estudar. Nunca esqueça dessa mesa.
+- 30/12 · padrão 1 · Guarde o calendário deste ano. No fim do próximo, você vai querer lembrar de onde Deus te tirou. Envie pra si mesmo se acredita.
 
 ## Lote _descartado-2026-11-23 (descartado, não publicado)
 
