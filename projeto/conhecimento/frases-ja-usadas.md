@@ -1,6 +1,6 @@
 # Frases já usadas (não repetir ideia nem estrutura)
 
-Gerado em 2026-12-16 a partir de lotes/*/posts.json.
+Gerado em 2026-12-23 a partir de lotes/*/posts.json.
 
 ## Lote 2026-11-14 (CONTRAEXEMPLO: tom de bronca/aula de gestão, não imitar)
 
@@ -95,6 +95,16 @@ Gerado em 2026-12-16 a partir de lotes/*/posts.json.
 - 28/12 · padrão 1 · Cada "não" que você ouviu este ano estava limpando a mesa pro "sim" que vem aí. Envie pra si mesmo se acredita.
 - 29/12 · padrão 2 · Nenhuma vitória sua começou em você. Começou numa mesa de cozinha, com alguém fazendo conta pra você poder estudar. Nunca esqueça dessa mesa.
 - 30/12 · padrão 1 · Guarde o calendário deste ano. No fim do próximo, você vai querer lembrar de onde Deus te tirou. Envie pra si mesmo se acredita.
+
+## Lote 2026-12-31
+
+- 31/12 · padrão 2 · À meia-noite, ninguém pergunta o cargo de quem está ao lado. Só abraça. Que o sucesso do ano novo nunca te tire esse abraço.
+- 01/01 · padrão 1 · Ano passado, você pediu forças pra aguentar. Este ano, vai pedir sabedoria pra cuidar de tanta bênção. Envie pra si mesmo se acredita.
+- 02/01 · padrão 3 · O ouro passa pelo fogo e sai valendo mais. Tudo o que você atravessou pra chegar aqui também faz parte do seu valor.
+- 03/01 · padrão 1 · Pedro jogou a rede a noite inteira e não pegou nada. Bastou uma palavra pra rede quase arrebentar de tanto peixe. Envie pra si mesmo se acredita.
+- 04/01 · padrão 4 · Um fio sozinho arrebenta no primeiro puxão. Trançados, seguram o peso que nenhum deles aguentaria sozinho. Manda pra quem está trançado com você neste ano.
+- 05/01 · padrão 2 · Os rios mais fundos são os que correm em silêncio. Que o seu ano tenha muita profundidade e pouco barulho.
+- 06/01 · padrão 1 · Este ano, alguém vai te apresentar assim: "eu vi tudo isso começar". E você vai sorrir, porque Deus também viu. Envie pra si mesmo se acredita.
 
 ## Lote _descartado-2026-11-23 (descartado, não publicado)
 
